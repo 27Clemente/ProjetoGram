@@ -1,7 +1,7 @@
 # ProjetoGram
 
 Oi! Esse é o meu primeiro projetinho sério de front-end 😅  
-É uma recriação da **tela de login antiga do Instagram (aquela de 2022)**, feita só com HTML e CSS. Eu fiz querendo aprender na prática como as coisas funcionam, e também para colocar no meu currículo.
+É uma recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS, com uma página de cadastro. Fiz querendo aprender na prática como as coisas funcionam.
 
 ![Tela de login](assets/main-foto.png)
 
@@ -32,15 +32,7 @@ Não usei JavaScript, nem framework, nem nada pronto. Tudo escrito na mão. Isso
 
 ## Como abrir
 
-É bem fácil: é só abrir o arquivo `index.html` no navegador. Não precisa instalar nada.
-
-Se quiser rodar como se fosse um site de verdade, abre o terminal na pasta do projeto e escreve:
-
-```bash
-python -m http.server 8000
-```
-
-Depois entra em `http://localhost:8000`. Pra ir no cadastro, clica em "Cadastre-se" ou abre o `signup.html`.
+Basta abrir o arquivo `index.html` no navegador. Não é necessário instalar nada nem rodar um servidor. Pra ir no cadastro, clica em "Cadastre-se" ou abre o `signup.html`.
 
 ## Como os arquivos estão organizados
 
