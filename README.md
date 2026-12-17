@@ -1,78 +1,73 @@
 # ProjetoGram
 
-Recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS puro, com uma página de cadastro complementar. Projeto desenvolvido para fins de estudo e para constar no currículo como demonstração de domínio de HTML5 e CSS3.
+Oi! Esse é o meu primeiro projetinho sério de front-end 😅  
+É uma recriação da **tela de login antiga do Instagram (aquela de 2022)**, feita só com HTML e CSS. Eu fiz querendo aprender na prática como as coisas funcionam, e também para colocar no meu currículo.
 
 ![Tela de login](assets/main-foto.png)
 
-## Sobre o projeto
+## Por que eu fiz isso
 
-O objetivo foi reproduzir fielmente a interface clássica do Instagram de 2022, sem frameworks ou bibliotecas externas — apenas HTML semântico e CSS. A página de login traz o layout em duas colunas (imagem ilustrativa à esquerda e formulário à direita), o card branco com borda cinza clara, os campos de usuário e senha, o botão azul de entrada, o link para cadastro, os botões das lojas de aplicativos e o rodapé com links em caixa alta.
+Eu comecei a estudar programação recentemente e queria um projeto para fixar o que estava aprendendo. Como a tela de login do Instagram é bem conhecida, pensei: "vou tentar reproduzir ela sem copiar o código de ninguém, só olhando e montando do meu jeito".
 
-Também foi implementada a **página de cadastro** (`signup.html`), seguindo o mesmo padrão visual, com o botão "Entrar com Facebook", o divisor "ou" e os campos de número/email, nome completo, nome de usuário e senha.
+No começo pareceu simples, mas depois fui percebendo os detalhes: o espaço entre os campos, a cor do botão, a borda do card, o rodapé... acabei aprendendo bastante mexendo neles.
 
-## Funcionalidades
+## O que tem no projeto
 
-- Tela de login com logo, campos de telefone/usuário/e-mail e senha
-- Botão de entrada estilizado e link para a página de cadastro
-- Página de cadastro com botão "Entrar com Facebook", divisor "ou" e formulário completo
-- Seção "Obtenha o aplicativo" com botões da App Store e Google Play
-- Rodapé com links (About us, Support, Blog, Press, API, Jobs, Privacy, Terms, etc.)
-- Layout responsivo: a coluna de imagem some em telas menores e os campos se ajustam em dispositivos móveis
+- A tela de login com o logo, campo de usuário e senha e o botão "Entrar"
+- Um link para ir para a tela de cadastro
+- A tela de cadastro (`signup.html`) com o botão de Facebook, o "ou" e os campos (celular/email, nome completo, usuário e senha)
+- Os botinhos da App Store e Google Play
+- O rodapé com os linkzinhos (About us, Support, Blog...)
+- Uma versão que se ajusta quando abre no celular (a foto da esquerda some e os campos ficam menores)
 
-## Tecnologias utilizadas
+## O que eu usei
 
-- **HTML5** — estrutura semântica das páginas
-- **CSS3** — flexbox, variáveis CSS (`custom properties`), media queries e unidades relativas
-- **Recursos visuais** — imagens PNG (logo, foto ilustrativa e botões das lojas)
+Só o básico mesmo:
 
-Sem JavaScript, sem frameworks e sem dependências externas.
+- **HTML** para montar a estrutura das páginas
+- **CSS** para deixar bonito e organizado (usei flexbox, umas variáveis de cor e as "media queries" para o celular)
+- As imagens que eu separei na pasta `assets`
 
-## Estrutura de arquivos
+Não usei JavaScript, nem framework, nem nada pronto. Tudo escrito na mão. Isso ajudou a entender melhor como as coisas funcionam por baixo.
 
-```
-Projetogram/
-├── index.html          # Página de login
-├── signup.html         # Página de cadastro
-├── style.css           # Estilos compartilhados (inclui responsividade)
-├── assets/
-│   ├── logo.png        # Logo "Projetogram" em estilo manuscrito
-│   ├── main-foto.png   # Imagem ilustrativa da coluna esquerda
-│   ├── appstore.png    # Botão de download da App Store
-│   └── googleplay.png  # Botão de download da Google Play
-└── README.md
-```
+## Como abrir
 
-## Como executar
+É bem fácil: é só abrir o arquivo `index.html` no navegador. Não precisa instalar nada.
 
-Basta abrir o arquivo `index.html` no navegador. Não é necessário instalar nada nem rodar um servidor.
-
-Se preferir servir os arquivos localmente, execute na pasta do projeto:
+Se quiser rodar como se fosse um site de verdade, abre o terminal na pasta do projeto e escreve:
 
 ```bash
 python -m http.server 8000
 ```
 
-E acesse `http://localhost:8000` no navegador. Para ir à tela de cadastro, clique em **Cadastre-se** ou acesse `signup.html`.
+Depois entra em `http://localhost:8000`. Pra ir no cadastro, clica em "Cadastre-se" ou abre o `signup.html`.
 
-## Decisões de implementação
+## Como os arquivos estão organizados
 
-- **Variáveis CSS:** cores principais (fundo `#FAFAFA`, azul do botão `#0095f6`, bordas `#e6e6e6`) foram centralizadas em `:root`-like variables dentro de `body`, facilitando manutenção e consistência entre as duas páginas.
-- **Flexbox:** usado para centralizar o conteúdo e organizar o formulário verticalmente, reproduzindo o alinhamento da interface original.
-- **Responsividade:** duas media queries (`850px` e `560px`) escondem a imagem lateral em telas menores e reduzem a largura dos campos no celular.
-- **Semântica e acessibilidade:** uso de `lang="pt-br"`, `meta viewport`, `alt` nas imagens e `user-select: none` em textos puramente decorativos.
+```
+Projetogram/
+├── index.html        (a tela de login)
+├── signup.html       (a tela de cadastro)
+├── style.css         (onde ficam todos os estilos)
+├── assets/
+│   ├── logo.png
+│   ├── main-foto.png
+│   ├── appstore.png
+│   └── googleplay.png
+└── README.md         (esse arquivo aqui)
+```
 
-## O que este projeto demonstra
+## Coisas que eu aprendi fazendo
 
-- Domínio de HTML5 semântico e organização de arquivos
-- Domínio de CSS3: flexbox, variáveis, pseudo-elementos, bordas e arredondamentos
-- Implementação de layout responsivo com media queries
-- Atenção a detalhes visuais na recriação de uma interface real
-- Boas práticas de acessibilidade e estrutura de projeto
+- Como organizar os arquivos de um projeto (separar HTML, CSS e imagens)
+- Como usar o flexbox para centralizar e alinhar as coisas
+- Como usar variáveis no CSS para não repetir a mesma cor várias vezes
+- Como fazer o layout se adaptar para telas menores
+- Que é importante prestar atenção nos detalhes pequenos — foi o que mais me ajudou a chegar perto da tela original
 
-## Autor
-
-Projeto criado por Thomas Clemente — [GitHub](https://github.com/Thomas-Clemente).
+Ainda tenho muito o que aprender, mas esse projeto me deu um pouco mais de confiança pra continuar. 🙂
 
 ---
 
-*Recriação educacional da interface do Instagram de 2022. O ProjetoGram não é afiliado ao Instagram/Meta.*
+Feito por Thomas Clemente — [meu GitHub](https://github.com/27Clemente).  
+*Projeto só pra estudar. Não tenho nada a ver com o Instagram/Meta, haha.*
