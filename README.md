@@ -1,6 +1,6 @@
 # ProjetoGram
 
-Recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS puro, com uma página de cadastro complementar. Projeto desenvolvido para fins de estudo e para constar no currículo como demonstração de domínio de HTML5 e CSS3.
+Recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS puro, com uma página de cadastro complementar. Projeto desenvolvido para fins de estudo.
 
 ![Tela de login](assets/main-foto.png)
 
@@ -46,13 +46,6 @@ Projetogram/
 
 Basta abrir o arquivo `index.html` no navegador. Não é necessário instalar nada nem rodar um servidor.
 
-Se preferir servir os arquivos localmente, execute na pasta do projeto:
-
-```bash
-python -m http.server 8000
-```
-
-E acesse `http://localhost:8000` no navegador. Para ir à tela de cadastro, clique em **Cadastre-se** ou acesse `signup.html`.
 
 ## Decisões de implementação
 
@@ -74,5 +67,3 @@ E acesse `http://localhost:8000` no navegador. Para ir à tela de cadastro, cliq
 Projeto criado por Thomas Clemente — [GitHub](https://github.com/Thomas-Clemente).
 
 ---
-
-*Recriação educacional da interface do Instagram de 2022. O ProjetoGram não é afiliado ao Instagram/Meta.*
