@@ -1,7 +1,6 @@
 # ProjetoGram
 
-Oi! Esse é o meu primeiro projetinho sério de front-end 😅  
-É uma recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS, com uma página de cadastro. Fiz querendo aprender na prática como as coisas funcionam.
+Esse projeto é uma recriação da **tela de login do Instagram (versão antiga, a utilizada em 2022)** em HTML e CSS, com uma página de cadastro. Fiz querendo aprender na prática como as coisas funcionam.
 
 ![Tela de login](assets/main-foto.png)
 
@@ -56,8 +55,6 @@ Projetogram/
 - Como usar variáveis no CSS para não repetir a mesma cor várias vezes
 - Como fazer o layout se adaptar para telas menores
 - Que é importante prestar atenção nos detalhes pequenos — foi o que mais me ajudou a chegar perto da tela original
-
-Ainda tenho muito o que aprender, mas esse projeto me deu um pouco mais de confiança pra continuar. 🙂
 
 ---
 
